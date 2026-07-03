@@ -12,12 +12,17 @@ This dashboard helps stakeholders understand how customers interact with banking
 ### Steps Followed
 
 Step 1 : Created dataset using 'Perplexity' for 10,000 records and also generated SQL queries(for creating table and inserting data into it) with the help of 'Perplexity'.  
+
 Step 2 : open 'SQL Server Management Studio' and created a database and created tables named 'Customers Table', 'Accounts Table', 'Transactions Table' and then inserted data into the tables.
+
 Step 3 : Removed date Inconsistencies in tables named 'Customers Table', 'Accounts Table' and 'Transactions Table' by writing update statements for all three tables to bring date in (MM/DD/YYYY) format with the help of 'Preplexity'.
+
 Step 4 : combined tables named 'Customers Table', 'Accounts Table' and 'Transactions Table' using columns name in each tables and created one single table named 'Combined Banking Dataset' by applying Left join in SQL query with the help of 'Perplexity'(there a lot of null values Starting from column: Account_AccountID because there were certain AccountID which existed in 'Transaction Table' but didn't exist in 'Account Table' and will be taken care of in PowerBI).
 
 Step 5 : Loaded Data into powerBI Desktop from 'SQL Server Management Studio'.
+
 Step 6 : Open power query editor & in view tab under Data preview section, check "column distribution", "column quality" & "column profile" options.
+
 Step 7 : Also since by default, profile will be opened only for 1000 rows so you need to select "column profiling based on entire dataset".
 
 Step 8 : Data Cleaning: 
